@@ -1,9 +1,10 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, Button } from 'react-native';
 
-const ProfileScreen = () => (
+const ProfileScreen = ({ navigation }: any) => (
     <View style={styles.container}>
         <Text style={styles.text}>Profile Screen</Text>
+        <Button title="Go to Wallet" onPress={() => navigation.navigate('Wallet')} />
     </View>
 );
 
